@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Open Instagram</title>
+  <script>
+    function openApp() {
+      // Direct deep link first
+      window.location = "instagram://user?username=turboshinedetailingss";
+
+      // Delay fallback longer (gives app more time to catch the deep link)
+      setTimeout(function() {
+        window.location = "https://instagram.com/turboshinedetailingss";
+      }, 1500); // 1.5 seconds
+    }
+  </script>
+</head>
+<body onload="openApp()">
+  <p>Opening Instagram...</p>
+  <noscript>
+    <meta http-equiv="refresh" content="0;url=https://instagram.com/turboshinedetailingss">
+  </noscript>
+</body>
+</html>
